@@ -1,0 +1,31 @@
+MY CUP OF TEA – CÁC THAY ĐỔI THEO FILE “CHỈNH SỬA WEBSITE”
+
+1. Featured Vouchers trên Home
+- Giữ Cafe Solo – 1 Drink + 1 Snack.
+- Thay Chill Together và Group Picnic bằng Cộng Cà Phê Gift Voucher 100K và ChaGo 1 Drink Voucher.
+- Ảnh Cộng dùng ảnh Cộng; ảnh ChaGo dùng ảnh ChaGo.
+
+2. Voucher Shop
+- Thiết kế banner riêng cho Cafe Vouchers và Workshop Vouchers.
+- Thêm lọc theo danh mục, giá, địa điểm, tìm kiếm và sắp xếp.
+- Danh mục voucher gồm 15 sản phẩm demo thuộc 8 thương hiệu/loại trải nghiệm trong yêu cầu.
+- Mỗi trang View Details có ảnh, tên/brand/type/giá, What’s Included, How to Use, Terms & Conditions, chọn số lượng và Add to Cart.
+- Cộng và ChaGo có gallery chỉ gồm ảnh tương ứng thương hiệu.
+
+3. Login
+- Thay form đăng nhập demo bằng nút Google/Facebook.
+- Giữ Continue as Guest.
+- Đã thêm Firebase Authentication integration scaffold. Cần nhập Firebase Web App config và bật provider trước khi OAuth hoạt động.
+
+4. Discover
+- Chuẩn hóa vibe còn 4 nhóm: Cozy & Relaxed, Minimal & Modern, Creative & Artistic, Outdoor & Garden.
+
+5. Responsive và hình ảnh
+- Bổ sung layout cho desktop/tablet/mobile ở Voucher Shop, Voucher Details và Login.
+- Thêm 13 ảnh WebP có kích thước 4K cho banner và voucher; ảnh nguồn trong PDF được giữ chất lượng tối đa có thể khi chuyển đổi.
+- Một số ảnh nguồn gốc nhỏ hơn 4K nên bản 4K là upscale, không thể tạo thêm chi tiết ảnh gốc.
+
+LƯU Ý
+- Giá, hạn dùng và quyền lợi voucher là giá prototype theo bảng trong tài liệu, chưa phải offer đã được đối tác xác nhận.
+- Checkout, đơn hàng và voucher code vẫn là mô phỏng; không xử lý thanh toán/đổi voucher thật.
+- Firebase config nằm ở js/firebase-config.js; không đưa Facebook App Secret vào frontend.
